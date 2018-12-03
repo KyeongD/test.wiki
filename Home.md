@@ -5,7 +5,7 @@
 # cert-issuer
 cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜잭션을 만들어 블록 체인 인증서를 발급하는 프로젝트이다.
 
-# 코드 실행 흐름
+## 코드 실행 흐름
 	"cert-issuer -c /etc/cert-issuer/conf.ini" 명령어를 실행하면, cert_issuer/__main__.py의 cert_issuer_main()이 실행된다. (config.py에 정의되어 있음)
 	Cert_issuer_main()의 내용
 __main__.py:
