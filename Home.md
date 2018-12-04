@@ -23,3 +23,11 @@ cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜
             = Issuer 클래스 생성  
             = Issuer.issue()실행 : issuer.py의 issue() 함수를 실행하고 실제로 issue하는 역할이다. 이 과정에서 Merkle tree의 생성도 같이 한다.  
             = Post_batch_actions(config)  
+
+## Docker를 이용한 간단한 학위 인증 과정
+1. Docker를 이용해서 가상의 비트코인 서버에 연결한다.
+2. 비트코인 서버에서 인증서를 받기위해 필요한 비트코인을 받는다.
+3. 학교 고유의 공용키를 받는다.
+4. 학교에 비트코인을 지불하여 인증서를 받는다.
+
+####[Docker 설치](install_Docker)
