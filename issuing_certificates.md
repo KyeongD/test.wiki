@@ -1,12 +1,12 @@
 # issuing certificates
-1. docker 실행  
+### 1. docker 실행  
     docker run -it bc/cert-issuer:1.0 bash  
 
-2. issuing address
-    issuer=`bitcoin-cli getnewaddress`
-    sed -i.bak "s/<issuing-address>/$issuer/g" /etc/cert-issuer/conf.ini
+### 2. issuing address  
+    issuer=`bitcoin-cli getnewaddress`  
+    sed -i.bak "s/<issuing-address>/$issuer/g" /etc/cert-issuer/conf.ini  
     bitcoin-cli dumpprivkey $issuer > /etc/cert-issuer/pk_issuer.txt  
-3. issuing certificates
+### 3. issuing certificates  
     `cp /cert-issuer/examples/data-testnet/unsigned_certificates/3bc1a96a-3501-46ed-8f75-49612bbac257.json /etc/cert-issuer/data/unsigned_certificates/`  
     `cp <cert-issuer-home>/data/unsigned_certificates/<your-cert-guid>.json /etc/cert-issuer/data/unsigned_certificates/`  
     위의 명령어는 unsigned certificate를 이용하여 비트코인을 생성할 수 있게 해준다.  
