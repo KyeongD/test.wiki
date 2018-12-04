@@ -8,18 +8,18 @@ cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜
 ## 코드 실행 흐름
 * `cert-issuer -c /etc/cert-issuer/conf.ini` 명령어를 실행하면, cert_issuer/__main__.py의 cert_issuer_main()이 실행된다. (config.py에 정의되어 있음)
 * Cert_issuer_main()의 내용  
-__main__.py:  
-Cert_issuer_main():  
-Config.get_config()    ; 설정을 불러온다  
-Issuer_certificates.main(config)	실행 
+    * __main__.py:  
+    * Cert_issuer_main():  
+    * Config.get_config()    ; 설정을 불러온다  
+    * Issuer_certificates.main(config)	실행 
 
 
 * Issue_certificates.main(config)의 내용
-Issue_certificates.py:  
-Main(app_config)	; 블록체인 설정 후 issue()실행 및 tx_id 반환  
-Issue()	; 트랜잭션 발행하고 tx_id(트랜잭션 아이디) 반환  
-Pre_batch_actions(config)  
-Ensure_balance()  
-Issuer 클래스 생성  
-Issuer.issue()실행	; issuer.py의 issue() 함수를 실행하고 실제로 issue하는 역할이다. 이 과정에서 Merkle tree의 생성도 같이 한다.  
-Post_batch_actions(config)  
+    * Issue_certificates.py:  
+    * main(app_config)	; 블록체인 설정 후 issue()실행 및 tx_id 반환  
+    * Issue()	; 트랜잭션 발행하고 tx_id(트랜잭션 아이디) 반환  
+    * Pre_batch_actions(config)  
+    * Ensure_balance()  
+    * Issuer 클래스 생성  
+    * Issuer.issue()실행	; issuer.py의 issue() 함수를 실행하고 실제로 issue하는 역할이다. 이 과정에서 Merkle tree의 생성도 같이 한다.  
+    * Post_batch_actions(config)  
