@@ -10,3 +10,8 @@
     docker-machine version 0.8.0, build b85aac1  
     
 Docker 설치 후 이 3 가지 명령을 수행하여 docker 실행에 필요한 버전을 모두 갖추었는지 확인할 수 있다. 세부 정보는 버전에 따라 다를 수 있으니, 시스템에서 이러한 명령어를 사용할 수 있는지 확인하는 단계이다.
+
+
+
+![Alt text](C:\Users\jo soung yun\Desktop\경연\2018-2\오픈소스\docker\00.jpg)
+Docker를 설치하고 정상적으로 실행하면 위의 화면을 얻을 수 있다.
