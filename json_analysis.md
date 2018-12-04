@@ -4,7 +4,7 @@
 .  
 ![12](https://user-images.githubusercontent.com/44947647/49427783-9d197f00-f7e7-11e8-875c-ced8d0f55045.JPG)
 
-#### json 파일을 열면 위와 같은 코드로 구성 되어있다.  
+#### json 파일을 열면 아래와 같은 코드로 구성 되어있다.  
 .  
 ![13](https://user-images.githubusercontent.com/44947647/49427889-dd78fd00-f7e7-11e8-9657-6159b85f4e77.JPG)
 
