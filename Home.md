@@ -9,9 +9,9 @@ cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜
 * `cert-issuer -c /etc/cert-issuer/conf.ini` 명령어를 실행하면, cert_issuer/__main__.py의 cert_issuer_main()이 실행된다. (config.py에 정의되어 있음)
 * Cert_issuer_main()의 내용  
     * __main__.py:  
-    * Cert_issuer_main():  
-    * Config.get_config() : 설정을 불러온다  
-    * Issuer_certificates.main(config) : 실행 
+        * Cert_issuer_main():  
+            * Config.get_config() : 설정을 불러온다  
+            * Issuer_certificates.main(config) : 실행 
 
 
 * Issue_certificates.main(config)의 내용
