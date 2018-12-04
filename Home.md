@@ -10,8 +10,8 @@ cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜
 * Cert_issuer_main()의 내용  
     * __main__.py:  
         * Cert_issuer_main():  
-            * Config.get_config() : 설정을 불러온다  
-            * Issuer_certificates.main(config) : 실행 
+            = Config.get_config() : 설정을 불러온다  
+            = Issuer_certificates.main(config) : 실행 
 
 
 * Issue_certificates.main(config)의 내용
