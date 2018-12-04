@@ -1,6 +1,8 @@
 # issuing certificates
 ### 1. docker 실행  
     docker run -it bc/cert-issuer:1.0 bash  
+![run](https://user-images.githubusercontent.com/44947647/49421249-6edd7480-f7d2-11e8-8317-18bc4d5a48f5.JPG)  
+명령어를 수행하여 docker를 실행한 모습이다.
 
 ### 2. issuing address  
     issuer=`bitcoin-cli getnewaddress`  
